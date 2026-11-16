@@ -22,7 +22,7 @@ Senior Software Engineer with 12+ years of experience building scalable backend 
 
 ### A note on my recent work
 
-Most of my current projects are **private**, including a SaaS platform running in production and an MVP built with a RAG-based reporting pipeline. The public repositories here reflect earlier experiments and studies. Happy to discuss my recent work in detail, so feel free to reach out.
+Most of my current projects are **private**, including a SaaS platform running in production. The public repositories here reflect earlier experiments and studies. Happy to discuss my recent work in detail, so feel free to reach out.
 
 ### Let's connect
 
